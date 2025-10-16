@@ -1,0 +1,3 @@
+1#//#Single#//#Occupied#//#1000#//#2#//#It has a balcony and overlooks the sea#//#Single Bed WiFi TV
+2#//#Single#//#Occupied#//#500#//#1#//#Overlooking the swimming pool and the public road#//#Single , Bed , WiFi , TV
+3#//#Suite#//#Occupied#//#5000#//#4#//#Full suite overlooking the sea, swimming pool and main road#//#Single ,Four Bed , WiFi , Smart , TV , Refrigerator , AC

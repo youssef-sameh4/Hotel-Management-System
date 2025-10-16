@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Hotel_Management_System", "Hotel_Management_System.csproj", "{96FDF71C-8FAD-43CB-B25A-11C7ADBB4C4B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{D71C0E5B-3425-44B2-A00C-2BF16AF34F62}"
+	ProjectSection(SolutionItems) = preProject
+		Bill.cs = Bill.cs
+		Booking.cs = Booking.cs
+		BookingFileOperations.cs = BookingFileOperations.cs
+		CreateTitle.cs = CreateTitle.cs
+		Customer.cs = Customer.cs
+		Data.cs = Data.cs
+		FileCustomr.cs = FileCustomr.cs
+		HotelMangementSystem.cs = HotelMangementSystem.cs
+		Person.cs = Person.cs
+		Room.cs = Room.cs
+		Roomfileoperations.cs = Roomfileoperations.cs
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{96FDF71C-8FAD-43CB-B25A-11C7ADBB4C4B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{96FDF71C-8FAD-43CB-B25A-11C7ADBB4C4B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{96FDF71C-8FAD-43CB-B25A-11C7ADBB4C4B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{96FDF71C-8FAD-43CB-B25A-11C7ADBB4C4B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {96B39FA9-EEEA-4979-8FB0-29B9F8B68C92}
+	EndGlobalSection
+EndGlobal
